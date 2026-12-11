@@ -2,6 +2,7 @@
 
 Aplikasi web **Point of Sale (POS)** dan **manajemen gudang** yang modern, bersih, dan terstruktur, dibangun dengan **Laravel 13 (PHP 8.4)**, **MySQL**, **Tailwind CSS**, **Alpine.js**, dan **Chart.js**, lengkap dengan integrasi **payment gateway Xendit** (sandbox-ready).
 
+[![Tests](https://github.com/Arfilal/pos-modern/actions/workflows/tests.yml/badge.svg)](https://github.com/Arfilal/pos-modern/actions/workflows/tests.yml)
 ![Laravel](https://img.shields.io/badge/Laravel-13-FF2D20?logo=laravel&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-8.4-777BB4?logo=php&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-8.0-4479A1?logo=mysql&logoColor=white)
