@@ -166,7 +166,11 @@ npm install
 cp .env.example .env        # Windows: copy .env.example .env
 php artisan key:generate
 
-# 3. Buat database MySQL kosong, mis. `pos_modern`, lalu:
+# 3a. (Opsional, tanpa MySQL lokal) Jalankan MySQL via Docker:
+docker compose up -d
+# lalu sesuaikan .env: DB_PORT=3307, DB_USERNAME=pos, DB_PASSWORD=posecret
+
+# 3b. Buat database MySQL kosong, mis. `pos_modern`, lalu:
 php artisan migrate:fresh --seed
 php artisan storage:link
 
@@ -222,5 +226,7 @@ APP_URL=http://localhost:8000
 ```bash
 php artisan test            # 30 test: auth Breeze + alur POS/Xendit/retur (PosFlowTest)
 ```
+
+Test yang sama berjalan otomatis di **GitHub Actions** (`.github/workflows/tests.yml`) pada setiap push & pull request ke `main`.
 
 `tests/Feature/PosFlowTest.php` mencakup: pembatasan role (403), transaksi tunai (stok & mutasi), webhook Xendit idempoten, restock, opname, dan persetujuan retur.
