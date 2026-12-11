@@ -22,6 +22,10 @@ Aplikasi web **Point of Sale (POS)** dan **manajemen gudang** yang modern, bersi
 |---|---|
 | ![Struk](docs/screenshots/04-struk-thermal.png) | ![Retur](docs/screenshots/05-retur-admin.png) |
 
+| Login | Register Pembeli |
+|---|---|
+| ![Login](docs/screenshots/07-login.png) | ![Register](docs/screenshots/08-register.png) |
+
 > 💡 **Tidak punya akun Xendit?** Checkout Xendit berjalan dalam **mode simulasi lokal** bila `XENDIT_SECRET_KEY` kosong — seluruh alur (keranjang → invoice → PAID → potong stok) tetap bisa didemokan. Lihat [Konfigurasi Xendit](#konfigurasi-xendit).
 
 ---
